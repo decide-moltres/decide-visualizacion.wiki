@@ -34,8 +34,7 @@ Nuestro aporte dentro del proyecto Decide como módulo de visualización nace de
 
 ![](https://fotos.subefotos.com/215a7788f03cd43ebe9b9ecb6f0c16bao.png)
 
-Toda la información de la tabla se puede ver con más profundidad en el siguiente enlace además de la siguiente imagen: https://github.com/decide-moltres/decide-visualizacion/graphs/contributors
-
+Toda la información de la tabla se puede ver con más profundidad en el [siguiente enlace](https://github.com/decide-moltres/decide-visualizacion/graphs/contributors) además de la siguiente imagen. 
 ![](https://fotos.subefotos.com/c2faad61b2c81e5fbb055affc35de320o.png)
 
 Para mas información acerca de las tareas asignadas a cada miembro puede acceder al [siguiente enlace](https://github.com/decide-moltres/decide-visualizacion/issues?utf8=%E2%9C%93&q=is%3Aissue+).
