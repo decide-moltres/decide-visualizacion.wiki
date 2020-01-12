@@ -17,9 +17,9 @@
 
 ## Enlaces de interés
 
-### Repositorio del código: https://github.com/decide-moltres/decide-visualizacion
+### [Repositorio del código](https://github.com/decide-moltres/decide-visualizacion)
 
-### Sistema desplegado: https://decide-moltres-visualizacion.herokuapp.com
+### [Sistema desplegado](https://decide-moltres-visualizacion.herokuapp.com)
 
 **user admin:** visualizacion
 
@@ -38,10 +38,26 @@ Toda la información de la tabla se puede ver con más profundidad en el siguien
 
 ![](https://fotos.subefotos.com/c2faad61b2c81e5fbb055affc35de320o.png)
 
-Para mas información acerca de las tareas asignadas a cada miembro puede acceder al siguiente enlace: https://github.com/decide-moltres/decide-visualizacion/issues?utf8=%E2%9C%93&q=is%3Aissue+
+Para mas información acerca de las tareas asignadas a cada miembro puede acceder al [siguiente enlace](https://github.com/decide-moltres/decide-visualizacion/issues?utf8=%E2%9C%93&q=is%3Aissue+).
 Para más información acerca de las horas dedicadas al proyecto se puede consultar la siguiente tabla en la que aparece un desglose de las horas invertidas en el proyecto:
 
 ![](https://fotos.subefotos.com/6f9a112ecad6cd83c71af5f44fbcf458o.png)
+
+En la tabla puede verse la siguiente información sobre la contribución de cada miembro del equipo al proyecto:
+
+* Commits: Commits hechos por cada miembro.
+* LoC (Líneas de código): Líneas de código generadas por cada miembro.
+* Test: Tests generados por cada miembro.
+* Issues: Issues internas gestionadas por cada miembro del equipo.
+* Incremento: Principal incremento funcional del que se ha hecho cargo el miembro del proyecto
+
+### Integración con otros equipos
+
+A continuación se puede ver los equipos con los que hemos decidido integrarnos. Uno de los mayores problemas a los que nos hemos enfrentado es que al ser el módulo de visualización, dependíamos directamente de los datos que nos llegasen desde el módulo de postprocesado, por lo que el hecho de que en nuestro equipo no tuviésemos módulo de postprocesado nos restringía las posibilidades a la hora de trabajar, pues no obtenemos los datos de las votaciones. Aun así, decidimos integrarnos con todos los módulos posibles dentro del equipo de desarrollo Moltres, que son los siguientes:
+
+[Cabina](https://github.com/decide-moltres/decide-cabina-angular), [Autenticación](https://github.com/decide-moltres/decide-Auth) y [Votación](https://github.com/decide-moltres/decide-votacion)
+
+La integración se realizará mediante Pull-Requests al [repositorio general](https://github.com/decide-moltres/decide), dónde los diferentes módulos revisarán los cambios para asegurar el correcto funcionamiento. Como módulo de visualización les ofreceremos una forma de visualizar los datos de las votaciones de forma gráfica, sencilla y amigable, a la vez que obtener todos los datos de las votaciones mediante diferentes exportaciones.
 
 ## Descripción del proyecto
 
@@ -162,7 +178,7 @@ Al crear una incidencia por primera vez, su estado será “Nueva”. Este se ir
 En cuando a la prioridad, se seleccionan unos estándares básicos dependiendo de el tipo de tarea y del momento en el que se encuentre el proyecto. Esto dependerá mucho también de las fechas de entregas del proyecto y de que se necesite para cada una de ellas. Todo lo que sea estrictamente necesario para el funcionamiento del proyecto y qué, además, deba de hacerse con rapidez, será clasificado con una prioridad “Alta”, mientras que pequeños incrementos que mejoran la calidad del proyecto pero no son estrictamente necesarios o aun hay mucho tiempo disponible para realizarlos, se clasificarán con una prioridad “Media” o “Baja”. 
 En cuanto al tipo de incidencia, especificará si esta añade una funcionalidad, una prueba, como podrían ser los test del sistema, o algo visual, como por ejemplo modificaciones en el CSS.
 En cuanto al apartado “Proyecto”, simplemente se especificará el proyecto al que pertenece la tarea, y finalmente “Milestones” se refiere para que entrega se debe de tener lista la tarea. En este proyecto hay tres Milestones o entregas, y es por ello que se hace una diferenciación, sería algo similar a una fecha de entrega. 
-A continuación se puede ver tanto en el siguiente link como en la imagen, una incidencia creada de ejemplo durante el proyecto bajo los criterios que se acaban de explicar: https://github.com/decide-moltres/decide-visualizacion/issues/4
+A continuación se puede ver tanto en el siguiente link como en la imagen, una incidencia creada de ejemplo durante el proyecto bajo los criterios que se acaban de explicar: [Enlace](https://github.com/decide-moltres/decide-visualizacion/issues/4)
 
 ![](https://subefotos.com/ver/?bdd759c36b48c6040c987c1be734a8c4o.png)
 
@@ -176,43 +192,42 @@ Pasemos al siguiente tipo de incidencias, incidencias de error. Estas son las in
 
 Aquí podemos ver la plantilla completa a seguir:
 
-**Descripción del problema**
-Breve descripción del problema encontrado.
+_**Descripción del problema**_
+_Breve descripción del problema encontrado._
 
-**Pasos seguidos para reproducir el error**
-Lo pasos a seguir son:
-1. Usted va a '....'
-2. Clica '....'
-3. Baje '....'
-4. Mire
+_**Pasos seguidos para reproducir el error**_
+_Lo pasos a seguir son:_
+_1. Usted va a '....'_
+_2. Clica '....'_
+_3. Baje '....'_
+_4. Mire_
 
-**Resultado deseado tras corregir el error**
-Reasumen del resultado que debemos obtener al arreglar el error.
+_**Resultado deseado tras corregir el error**_
+_Reasumen del resultado que debemos obtener al arreglar el error._
 
-**Pantallazos**
-Si es posible, adjuntar pantallazos del error.
+_**Pantallazos**_
+_Si es posible, adjuntar pantallazos del error._
 
-**Información de la maquina utilizada:**
- - Sistema operativo:
- - Buscador usado:
- - Versión del sistema operativo:
+_**Información de la maquina utilizada:**_
+ _- Sistema operativo:_
+ _- Buscador usado:_
+ _- Versión del sistema operativo:_
 
-**Posible solución**
-Explique resumidamente una o varias posibles soluciones.
+_**Posible solución**_
+_Explique resumidamente una o varias posibles soluciones._
 
-Al TERMINAR LA INCIDENCIA BORRE LAS SIGUIENTES LÍNEAS
-**RECUERDE AÑADIR:**
-- ¡¡¡Añadir un estado a la incidencia con las etiquetas!!!
-- ¡¡¡Añadir una prioridad a la incidencia con las etiquetas!!!
-- ¡¡¡Añadir un tipo a la incidencia con las etiquetas!!!
-- ¡¡¡Asignar la incidencia a una persona y al proyecto!!!
-
+_Al TERMINAR LA INCIDENCIA BORRE LAS SIGUIENTES LÍNEAS_
+_**RECUERDE AÑADIR:**_
+_- ¡¡¡Añadir un estado a la incidencia con las etiquetas!!!_
+_- ¡¡¡Añadir una prioridad a la incidencia con las etiquetas!!!_
+_- ¡¡¡Añadir un tipo a la incidencia con las etiquetas!!!_
+_- ¡¡¡Asignar la incidencia a una persona y al proyecto!!!_
 
 En primer lugar habrá que elegir un titulo que defina brevemente y con claridad el error que ha de corregirse, seguido de una descripción del error. Posteriormente, se deberán explicar los pasos que se van a seguir para solucionar el error encontrado. Es importante explicaros con claridad para que otros miembros del equipo sepan cómo afrontar este problema en otras situaciones futuras. Será importante también especificar cuál será eel resultado que debemos obtener una vez que el error detectado sea resuelto, ya que así sabremos con seguridad cuando se puede dar por finalizada la incidencia de error. En adición, se deberán incluir capturas de pantallas que muestren el error detectado para que los miembros del equipo puedan ver rápidamente dónde se encuentra el error, ya que a lo mejor es un error con el que ya tienen experiencia y pueden resolverlo rápidamente. Se deberá adjuntar información de la máquina utilizada durante la aparición del error, ya que puede ser un fallo de incompatibilidad o configuración, y finalmente, dejar una o varias posibles soluciones planteadas para solucionar el error. 
 
 En cuanto a las etiquetas que se pueden seleccionar son las mismas que ya hemos explicado anteriormente con el desarrollo de las incidencias de tarea.
 
-En el siguiente enlace se puede ver un ejemplo de una incidencia de error que ha sido tratada durante el desarrollo de nuestro proyecto: https://github.com/decide-moltres/decide-visualizacion/issues/21
+En el siguiente enlace se puede ver un ejemplo de una incidencia de error que ha sido tratada durante el desarrollo de nuestro proyecto: [Enlace](https://github.com/decide-moltres/decide-visualizacion/issues/21)
 
 ![](https://subefotos.com/ver/?8380ab49ccbe53fae9a8f9d86e172e5ao.png)
 
@@ -241,13 +256,15 @@ Gracias al uso de un IDE tenemos un editor de código fuente con herramientas de
 Es por ello, que el equipo empezó a utilizar Visual Studio Code 26076a4d como entorno de desarrollo. Para instalarlo, utilizamos la tienda de Ubuntu, “Software de Ubuntu”, en la que buscamos Visual Studio Code y lo instalamos.
 Antes de continuar, es necesario realizar una serie de pasos para poder utilizar Visual Studio y posteriormente desarrollar Decide en él:
 
-1. Tener acceso al repositorio de Github del equipo (https://github.com/decide-moltres/decide-visualizacion).
+1. Tener acceso al repositorio de [GitHub del equipo](https://github.com/decide-moltres/decide-visualizacion)
 2. Clonar este repositorio en nuestro equipo.
 3. Abrir, ahora sí, Visual Studio Code.
-4. Finalmente, para abrir la carpeta que contiene el proyecto y empezar a trabajar, seguimos la siguiente ruta: File > Open Folder…
-5. Ya estamos utilzando el proyecto de Decide. Para nuestro módulo, visualización, nos centraremos en el archivo visualizer.html, que está en la siguiente ruta: decide > visualizer > templates > visualizer > visualizer.html
+4. Finalmente, para abrir la carpeta que contiene el proyecto y empezar a trabajar, seguimos la siguiente ruta: _File > Open Folder…_
+5. Ya estamos utilzando el proyecto de Decide. Para nuestro módulo, visualización, nos centraremos en el archivo visualizer.html, que está en la siguiente ruta: _decide > visualizer > templates > visualizer > visualizer.html_
 
-No obstante, debido a problemas con las máquinas virtuales, un miembro de nuestro equipo se vio en la necesidad de utilizar PyCharm Community 2019.3.1. Nosotros hemos utilizado la versión gratuita, por supuesto. Para su instalación, en Ubuntu, solo sería necesario la ejecución del siguiente comando en la consola de Ubuntu: sudo snap install pycharm-community –classic
+No obstante, debido a problemas con las máquinas virtuales, un miembro de nuestro equipo se vio en la necesidad de utilizar [PyCharm Community 2019.3.1.](https://confluence.jetbrains.com/display/PYH/PyCharm+2019.3.1+Release+Notes) Nosotros hemos utilizado la versión gratuita, por supuesto. Para su instalación, en Ubuntu, solo sería necesario la ejecución del siguiente comando en la consola de Ubuntu: 
+
+`sudo snap install pycharm-community –classic`
 
 Para trabajar en Decide, hemos utilizado los lenguajes de programación acordes a la visualización del proyecto, tales como HTML5, JavaScript, jQuery y Python.
 Para la exportación del pdf, hemos utilizado la librería de jsPDF. Luego, para la exportación de Excel, hemos utilizado un par de métodos hechos con Python. Para la creación de las gráficas de barras y de “queso”, hemos utilizado la librería de morris.js.
@@ -260,8 +277,7 @@ En primer lugar disponemos de nuestro panel de proyecto, donde con un vistazo r�
 
 ![](https://subefotos.com/ver/?238b33ad5f4ba3152f9f3b3cd34786f1o.png)
 
-Esta pantalla es muy útil ya que en todo momento cualquier miembro del equipo puede acceder y ver rápidamente cual es el estado del proyecto en todo momento, así como gestionares sus propias tareas según sus necesidades y sus preferencias. 
-Se tomó como decisión común que la mejor manera de trabajar sería gestionando las ramas todos por igual, es decir, que todas las ramas que se creasen fuesen según la funcionalidad a implementar en cada momento, así si algún miembro del equipo quiere obtener una parte del código que aun no está lo suficientemente refinada como para subirla a la rama principal, pueda de un simple vistazo buscar por nombre cual es la rama en la que se encuentra el código que busca. En la siguiente imagen se pueden ver algunas de las ramas del proyecto que siguen este patrón de rama por funcionalidad.
+Esta pantalla es muy útil ya que en todo momento cualquier miembro del equipo puede acceder y ver rápidamente cual es el estado del proyecto en todo momento, así como gestionares sus propias tareas según sus necesidades y sus preferencias. Se tomó como decisión común que la mejor manera de trabajar sería gestionando las ramas todos por igual, es decir, que todas las ramas que se creasen fuesen según la funcionalidad a implementar en cada momento, así si algún miembro del equipo quiere obtener una parte del código que aun no está lo suficientemente refinada como para subirla a la rama principal, pueda de un simple vistazo buscar por nombre cual es la rama en la que se encuentra el código que busca. En la siguiente imagen se pueden ver algunas de las ramas del proyecto que siguen este patrón de rama por funcionalidad.
 
 ![](https://subefotos.com/ver/?3e8fcb51a9dda19207d45c4e07deb14do.png)
 
@@ -269,12 +285,12 @@ Dentro del trabajo de cada usuario en su rama, era importante poner en común un
 
 Para elegir la rama hacia la que queremos hacer el commit sería tan fácil como hacer:
 
-**git status:** Para ver cuales son los archivos que hemos modificado en local y que se van a hacer con nuestro próximo **commit. git add nombrearchivo o git add . **: Mediante estos comandos seleccionamos los archivos que queremos subir al repositorio, con git add . estaríamos seleccionado todos los archivos que nos han aparecido tras realizar git status.  **git commit -m “#XX | Título del commit | X.X.X | Tipo de commit” -m “Descripción del commit”** 
+`git status`: Para ver cuales son los archivos que hemos modificado en local y que se van a hacer con nuestro próximo `commit. git add nombrearchivo o git add .` : Mediante estos comandos seleccionamos los archivos que queremos subir al repositorio, con git add . estaríamos seleccionado todos los archivos que nos han aparecido tras realizar git status. `git commit -m “#XX | Título del commit | X.X.X | Tipo de commit” -m “Descripción del commit”`
 
 Este es el comando que seguiríamos para realizar un commit en nuestro proyecto, que sigue la siguiente plantilla: 
-#XX: Id de la tarea asociada al commit
-X.X.X: Versión de la subida a realizar
-Podemos ver muchos ejemplos en el repositorio de nuestro proyecto accediendo a este enlace: https://github.com/decide-moltres/decide-visualizacion/commits/master
+`XX: Id de la tarea asociada al commit`
+`X.X.X: Versión de la subida a realizar`
+Podemos ver muchos ejemplos en el repositorio de nuestro proyecto accediendo a [este enlace](https://github.com/decide-moltres/decide-visualizacion/commits/master)
 En la siguiente imagen también dejamos algunos ejemplos de esto mismo:
 
 ![](https://subefotos.com/ver/?f4ac4cd645b1ac03d113467ce97ef01bo.png)
@@ -290,8 +306,8 @@ Para finalizar con esta explicación sobre gestión del código fuente, menciona
 
 Desde el principio de la asignatura, todos los miembros del equipo de Decide-moltres-visualización estuvimos de acuerdo en integrarnos con los demás equipos de decide-moltres. Otra cosa que teníamos clara todos los equipos es que para que esta integración pudiese realizarse con éxito, tendríamos que utilizar la herramienta de GitHub.
 GitHub es una forja para alojar proyectos utilizando el sistema de control de versiones Git. Se utiliza principalmente para la creación de código fuente de programas de ordenador. El software que opera GitHub fue escrito en Ruby on Rails.
-Es por ello, que en un principio creamos una organización, decide-moltres, con la que hicimos un “folk” del repositorio que se nos había proporcionado desde la asignatura (https://github.com/EGCETSII/decide). Una vez hecho este Folk, creamos distintos repositorios en la organización, uno para cada módulo (cabina, votación, auth, visualización…). La dirección de la organización es https://github.com/decide-moltres.
-Una vez que cada equipo tuvo su repositorio, comenzamos a trabajar. Nuestro repositorio de visualización es https://github.com/decide-moltres/decide-visualizacion . Lo primero que hicimos fue realizar las plantillas de incidencias, con motivo de facilitar la correcta incorporación de cada miembro del equipo a esta integración y también para que todos supiésemos qué y cómo escribir cada una de estas incidencias.
+Es por ello, que en un principio creamos una organización, decide-moltres, con la que hicimos un “fork” del [repositorio](https://github.com/EGCETSII/decide) que se nos había proporcionado desde la asignatura. Una vez hecho este Folk, creamos distintos repositorios en la organización, uno para cada módulo (cabina, votación, auth, visualización…). La dirección de la organización es [esta](https://github.com/decide-moltres).
+Una vez que cada equipo tuvo su repositorio, comenzamos a trabajar. Nuestro repositorio de visualización es [el siguiente](https://github.com/decide-moltres/decide-visualizacion). Lo primero que hicimos fue realizar las plantillas de incidencias, con motivo de facilitar la correcta incorporación de cada miembro del equipo a esta integración y también para que todos supiésemos qué y cómo escribir cada una de estas incidencias.
 Después, tuvimos una reunión en la que nos dividimos qué íbamos a hacer cada uno. Comenzamos con la configuración del proyecto, y, una vez hecha esta configuración, empezar la implementación de las diversas cosas que habíamos pensado como: creación de gráficas que visibilicen los resultados, creación de un css más amigable al usuario, implementación de una exportación de los resultados y estas gráficas tanto a PDF como a Excel, traducción de la página principal, creación de una página que facilite el contacto del usuario con los desarrolladores y otra que presente a cada miembro de decide-moltres.
 El proceso de creación de una incidencia depende del tipo que sea. A continuación, explicamos qué contiene cada una de ellas:
 
@@ -359,7 +375,7 @@ Después de colocar las etiquetas, debe indicarse a qué proyecto pertenece la i
 Y, por último, se indica la milestone a la que pertenece, que, según la asignatura, puede ser M1, M2, M3 y M4.
 Una vez creadas las incidencias, se empieza a trabajar. Para ello, se crea una rama acorde en la que cada miembro trabaja.
 A la hora de realizar commits tanto al repositorio propio como a la rama correspondiente a cada tarea, seguimos el siguiente patrón:
-#NúmeroDeIncidenciaAsociada Nombre del commit | Versión | Tipo (Funcionalidad, Configuración o Prueba)
+`#NúmeroDeIncidenciaAsociada Nombre del commit | Versión | Tipo (Funcionalidad, Configuración o Prueba)`
 Después del commit, que será siempre en nuestra rama (en la que estemos trabajando), desde Github.com realizamos un pull request a máster.
 Esto es así puesto que el comando $ git merge, nunca nos funcionó como debería. Por ello, nos vimos obligados a utilizar la herramienta de pull request, que nos permite, tanto comprobar cómo va Travis como los posibles conflictos que haya con la rama máster.
 Travis-CI es un sistema de Integración Continua, gratuita para proyectos Open Source y de pago para proyectos privados. Se integra sin problemas con GitHub y automáticamente ejecuta el pipeline definido en cada push o pull requests. Testea y buildea aplicaciones escritas en Ruby, Node, Objective-C, Go, Java, C# y F#, entre otras (que corran en Linux).
@@ -382,9 +398,9 @@ Con esta decisión también hacíamos cumplir la idea de realizar la integració
 Con todo esto nos hemos asegurado de tener una versión de nuestro proyecto final en heroku.
 Tras tener toda la aplicación desplegada con la última versión del repositorio GitHub procedemos a la entrega del proyecto. Podemos diferenciar dos partes de la entrega: Código y documentación.
 
-Por una parte, el código estará subido en su última versión completa al repositorio del equipo de desarrollo: https://github.com/decide-moltres/decide-visualizacion
-A la vez que estará en funcionamiento desplegado en Heroku a través del siguiente enlace: http://decide-moltres-visualizacion.herokuapp.com/
-Se tendrá que rellenar el siguiente formulario completo con la información corespondiente del grupo https://forms.office.com/Pages/ResponsePage.aspx?id=TmhK77WBHEmpjsezG-bEaQKkCykoczJPnsNJZMMkCNlUMVJIOVMwSE9EOUgxNjVBTUJaOVY0MkNDRy4u
+* Por una parte, el código estará subido en su última versión completa al repositorio del [equipo de desarrollo](https://github.com/decide-moltres/decide-visualizacion).
+* A la vez que estará en funcionamiento desplegado en Heroku a través del [siguiente enlace](http://decide-moltres-visualizacion.herokuapp.com/).
+* Se tendrá que rellenar el [siguiente formulario](https://forms.office.com/Pages/ResponsePage.aspx?id=TmhK77WBHEmpjsezG-bEaQKkCykoczJPnsNJZMMkCNlUMVJIOVMwSE9EOUgxNjVBTUJaOVY0MkNDRy4u) completo con la información correspondiente del grupo. 
 El código será revisado por todos los componentes del grupo, así como probando la aplicación tanto en local como desplegada para asegurar que todo funcione correctamente antes de la entrega. Es importante que todo esté entregado correctamente antes del 12 de enero a las 23:59, ya que una vez que pase esta fecha no se podrán realizar modificaciones de la entrega, y en caso de hacerlo supondrá el suspenso inmediato o el rechazo del proyecto.
 
 La otra parte que jugará un gran papel en la gestión de entregas será la entrega de documentación. La documentación requerida para este proyecto es la siguiente:
@@ -393,9 +409,9 @@ La otra parte que jugará un gran papel en la gestión de entregas será la entr
 * Documentación del proyecto
 * Diario del equipo
 
-Todos estos documentos deben de ser rellenados con formalidad, cumpliendo la normativa que se puede ver en el siguiente enlace: https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto además de cumplir los criterios de evaluación que exije le proyecto, los cuales se pueden ver también en el siguiente enlace: https://1984.lsi.us.es/wiki-egc/images/egc/5/56/TrabajoEGC_1920.pdf
+Todos estos documentos deben de ser rellenados con formalidad, cumpliendo la normativa que se puede ver en el [siguiente enlace](https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto), además de cumplir los criterios de evaluación que exige el proyecto, los cuales se pueden ver también en el [siguiente enlace](https://1984.lsi.us.es/wiki-egc/images/egc/5/56/TrabajoEGC_1920.pdf).
 
-La documentación será subida a la wiki del repositorio del equipo  de desarrollo, y podrá acceder a  ella a través del siguiente enlace: https://github.com/decide-moltres/decide-visualizacion/wiki
+La documentación será subida a la wiki del repositorio del equipo  de desarrollo, y podrá acceder a  ella a través del [siguiente enlace](https://github.com/decide-moltres/decide-visualizacion/wiki).
 
 La documentación también pasará un control para ser entregada, dónde menos 3 miembros del equipo comprobarán cada parte de la documentación que no hayan hecho ellos, es decir, no se podrá entregar nada de la documentación sin que esta haya sido revisada por alguien más a parte del propio autor. 
 
@@ -424,23 +440,23 @@ Cuando nuestra incidencia esté completa también es importante acordarse de asi
 Con todo esto ya tenemos nuestra incidencia subida a Github. A continuación, la persona que tiene asignada esta incidencia deberá de leer la incidencia detenidamente y empezar a realizar los cambios en su IDE. En nuestro caso tenemos una maquina virtual en Ubuntu con visual estudio instalado la cual usamos para implementar los cambios de decide.
 Antes de nada, para que no haya conflictos en el repositorio nos vamos a la rama Master y continuación desde master creamos una nueva rama en donde iremos subiendo nuestra implementación. Escribimos los siguientes comandos en la terminal de comandos de Ubuntu:
 
-* git status (comprobamos donde estamos)
-* git checkout master (nos cambiamos a la rama master)
-* git status (confirmamos el cambio de rama)
-* git pull (actualizamos la rama master a su ultima versión para no tener conflictos)
-* git branch -b nombreNuevaRama (creamos la rama nombreNuevaRama)
-* git checkout nombreNuevaRama (nos movemos a la nueva rama creada)
-* git status (confirmamos el cambio de rama)
+`git status (comprobamos donde estamos)`
+`git checkout master (nos cambiamos a la rama master)`
+`git status (confirmamos el cambio de rama)`
+`git pull (actualizamos la rama master a su ultima versión para no tener conflictos)`
+`git branch -b nombreNuevaRama (creamos la rama nombreNuevaRama)`
+`git checkout nombreNuevaRama (nos movemos a la nueva rama creada)`
+`git status (confirmamos el cambio de rama)`
 
 Con estos comandos ya tenemos nuestra rama en local para realizar cambios.
 Vamos a dirigirnos al repositorio de github y en nuestro proyecto podemos poner la incidencia con el estado de “En proceso” para empezar a codificar la implementación que debemos hacer.
 Cuando tengamos una parte del código escrito y funcional y vemos que tiene sentido subirlo a GitHub debemos usar los siguientes comandos:
 
-* git status (además de decirnos en que rama estamos también podemos ver con este comando que archivos hemos modificado)
-* git add . (añadimos todos los cambios realizados al commit que vamos a subir a github, en su defecto si no queremos subir todo podemos hacer git add urlArchivoQueQueramos y así subir solo algunos archivos en concreto)
-* git commit -m “Titulo del commit” -m “cuerpo del commit”
-(**) es importante recalcar que el titulo del commit debe de cumplir la plantilla para commits que el grupo haya acordado
-* git push origin nombredeLaRama (así subimos a la rama que queramos los cambios implementados)
+`git status `(además de decirnos en que rama estamos también podemos ver con este comando que archivos hemos modificado)
+`git add .` (añadimos todos los cambios realizados al commit que vamos a subir a github, en su defecto si no queremos subir todo podemos hacer git add urlArchivoQueQueramos y así subir solo algunos archivos en concreto)
+`git commit -m “Titulo del commit” -m “cuerpo del commit”`
+**(**)** es importante recalcar que el titulo del commit debe de cumplir la plantilla para commits que el grupo haya acordado
+`git push origin nombredeLaRama `(así subimos a la rama que queramos los cambios implementados)
 
 Esta lista de comandos la repetimos tantas veces como queramos subir una actualización al repositorio de GitHub.
 Finalmente, cuando toda la implementación esté realizada y todo el código este subido a la rama correspondiente debemos de unir nuestra rama con la de master. Ya se con el git merge o con un pull request hacia master. De las dos formas (si se diera el caso) podemos encontrar conflictos los cuales tenemos que solucionar con la ayuda de GitHub. Cuando los conflictos estén resueltos las dos ramas se fusionarán y quedara la unión de estas en la rama master. 
