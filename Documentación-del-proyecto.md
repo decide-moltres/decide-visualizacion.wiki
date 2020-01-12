@@ -123,8 +123,11 @@ A la hora de abordar el desarrollo del proyecto debemos diferenciar las diferent
 ![](https://fotos.subefotos.com/86334c7049c53b2702b78e3dafceab2do.png)
 
 **#56:** Id de la Issue
+
 **Creación de test contacto**: Resumen del commit realizado
+
 **1.0.0:** Versión 
+
 **Prueba:** Tipo de commit
 
 ![](https://subefotos.com/ver/?0b699e3d32372f590f4326e39f2c9e92o.png)
