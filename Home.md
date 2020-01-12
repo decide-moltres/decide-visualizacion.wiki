@@ -1,4 +1,3 @@
-# DOCUMENTACIÓN DEL PROYECTO	
 # Decide-Moltres-Visualización
 
 * Grupo 1
