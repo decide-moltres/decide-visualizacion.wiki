@@ -156,7 +156,7 @@ A la hora de abordar el desarrollo del proyecto debemos diferenciar las diferent
 
 3. **Creación de ramas:** Una vez las tareas ya estén creadas y asignadas se procederá a trabajar individualmente en cada tarea. Cada miembro del equipo creará su propia rama dependiendo la funcionalidad en la que esté trabajando en cada momento. Esto es muy útil ya que protege al proyecto frente a posibles errores durante el desarrollo, y al estar divididos por funcionalidades facilita a los miembros del equipo el poder acceder a cualquier rama en caso de necesitar una parte del código en concreto. Una vez creada la rama y se empiece a trabajar en la tarea, se deberá cambiar el estado de la tarea mediante las etiqueta, ya que esta pasará de ser “nueva” a estar “en progreso”. En las siguientes imágenes se puede ver tanto la diferencia de estados en las tareas, así como algunas de las diferentes ramas creadas a lo largo del desarrollo del proyecto.  De igual manera, toda la información acerca de estas tareas se puede ver en gestión de incidencias.
 
-![](https://subefotos.com/ver/?e17e5d0771d52fea7c81641c6776c89eo.png)
+![](https://fotos.subefotos.com/e17e5d0771d52fea7c81641c6776c89eo.png)
 
 4. **Desarrollo de la funcionalidad:**  Una vez la rama ya esté activa, cada miembro trabajará individualmente en su rama desarrollando la funcionalidad correspondiente. Algo importante en esta fase del proceso serán los commits, ese decir, las diferentes subidas que se van realizando a la rama para tener el código en el repositorio. Siguiendo el manual de buenas prácticas,  los commits son una parte muy importante, ya que según cómo se realicen estos, será más fácil o más complejo entender que se está aportando con cada subida. Es por ello que también consideramos crear una plantilla para los commits, que consta de lo siguiente:
 
@@ -170,7 +170,7 @@ A la hora de abordar el desarrollo del proyecto debemos diferenciar las diferent
 
 **Prueba:** Tipo de commit
 
-![](https://subefotos.com/ver/?0b699e3d32372f590f4326e39f2c9e92o.png)
+![](https://fotos.subefotos.com/0b699e3d32372f590f4326e39f2c9e92o.png)
 
 Haremos especial hincapié en la versión, ya que se decidió organizar los commits según la versión en la que se estuviese trabajando a través de 3 cifras, dónde la primera refleja un cambio muy significativo de código, la segunda cifra un cambio normal y la tercera un cambio pequeño. 
 
@@ -190,13 +190,13 @@ Para facilitar el sistema de creación de incidencias, se deciden realizar plant
 Diferenciaremos dos tipos de issues, las de tareas, que serán las funcionalidades a  desarrollar durante el proyecto y las de error, que se crearán cuando uno de los miembros del equipo detecte un error en el proyecto principal. Estas serán muy importantes ya que deberán ser resueltas para el correcto funcionamiento final del proyecto. Veremos ambas plantillas y explicaremos todas las posibles clasificaciones y etiquetas que se consideran para la creación de las mismas.
 En primer lugar, incidencias de tarea:
 
-![](https://subefotos.com/ver/?0351c6bb93893c9c22e3ca33029bb70do.png)
+![](https://fotos.subefotos.com/0351c6bb93893c9c22e3ca33029bb70do.png)
 
 Cómo podemos ver se requieren diferentes campos, en primer lugar un título que resuma con claridad la tarea que se va a realizar, procedido de una breve descripción que explique con mayor detalle la tarea. Como contenido opcional se podrá especificar qué solución tecnológica se va a aplicar para realizar la tarea, y si procede, información adicional sobre ésta. Una vez rellenados estos campos se deberá pasar a la selección de los siguientes: 
 Asignados: se especificará a qué miembro del equipo se le asigna la tarea.
 Etiquetas: Las etiquetas ayudan a entender en que estado se encuentra la tarea. Las etiquetas disponibles para nuestro proyecto son las siguientes: 
 
-![](https://subefotos.com/ver/?b2489bd7638469b90e4fbca8e4b7ab74o.png)
+![](https://fotos.subefotos.com/b2489bd7638469b90e4fbca8e4b7ab74o.png)
 
 Al crear una incidencia por primera vez, su estado será “Nueva”. Este se irá modificando dependiendo del estado en el que se encuentre. Una vez que se haya creado la rama para trabajar en la tarea, este pasará a ser “En progreso”, y finalmente cuando se haya terminado el desarrollo de esta tarea y se haya subido a la rama principal, se dará por finalizada si no se ha encontrado ningún error que deba de tratarse antes. En el caso de que una tarea esté cerrada pero un miembro del equipo encuentre algún fallo, la tarea se reabrirá y además se creará una nueva incidencia de error que deberá ser tratada con posterioridad.  
 En cuando a la prioridad, se seleccionan unos estándares básicos dependiendo de el tipo de tarea y del momento en el que se encuentre el proyecto. Esto dependerá mucho también de las fechas de entregas del proyecto y de que se necesite para cada una de ellas. Todo lo que sea estrictamente necesario para el funcionamiento del proyecto y qué, además, deba de hacerse con rapidez, será clasificado con una prioridad “Alta”, mientras que pequeños incrementos que mejoran la calidad del proyecto pero no son estrictamente necesarios o aun hay mucho tiempo disponible para realizarlos, se clasificarán con una prioridad “Media” o “Baja”. 
@@ -204,15 +204,15 @@ En cuanto al tipo de incidencia, especificará si esta añade una funcionalidad,
 En cuanto al apartado “Proyecto”, simplemente se especificará el proyecto al que pertenece la tarea, y finalmente “Milestones” se refiere para que entrega se debe de tener lista la tarea. En este proyecto hay tres Milestones o entregas, y es por ello que se hace una diferenciación, sería algo similar a una fecha de entrega. 
 A continuación se puede ver tanto en el siguiente link como en la imagen, una incidencia creada de ejemplo durante el proyecto bajo los criterios que se acaban de explicar: [Enlace](https://github.com/decide-moltres/decide-visualizacion/issues/4)
 
-![](https://subefotos.com/ver/?bdd759c36b48c6040c987c1be734a8c4o.png)
+![](https://fotos.subefotos.com/bdd759c36b48c6040c987c1be734a8c4o.png)
 
 Como hemos explicado anteriormente, siguiendo buenas prácticas, los commits están relacionados con la incidencia de la que proceden mediante la Id.  En la siguiente imagen se puede ver cómo gracias al uso de esto, podemos acceder fácilmente a los commits que están asociados a esta incidencia:
 
-![](https://subefotos.com/ver/?447ce7f1f63de2ce44eb85f03ee58994o.png)
+![](https://fotos.subefotos.com/447ce7f1f63de2ce44eb85f03ee58994o.png)
 
 Pasemos al siguiente tipo de incidencias, incidencias de error. Estas son las incidencias donde un miembro del equipo ha detectado un error en el proyecto y deben ser solventadas con la mayor prioridad posible. Al crear una incidencia seleccionaremos que es de tipo “Error” y accederemos al siguiente formulario con la plantilla ya creada. 
 
-![](https://subefotos.com/ver/?8380ab49ccbe53fae9a8f9d86e172e5ao.png)
+![](https://fotos.subefotos.com/8380ab49ccbe53fae9a8f9d86e172e5ao.png)
 
 Aquí podemos ver la plantilla completa a seguir:
 
@@ -253,11 +253,11 @@ En cuanto a las etiquetas que se pueden seleccionar son las mismas que ya hemos 
 
 En el siguiente enlace se puede ver un ejemplo de una incidencia de error que ha sido tratada durante el desarrollo de nuestro proyecto: [Enlace](https://github.com/decide-moltres/decide-visualizacion/issues/21)
 
-![](https://subefotos.com/ver/?8380ab49ccbe53fae9a8f9d86e172e5ao.png)
+![](https://fotos.subefotos.com/d6edaf17586731f2497a85bc3f4e3813o.png)
 
-![](https://subefotos.com/ver/?92bdfd71f22e4868c2dee26c4bc04ec1o.png)
+![](https://fotos.subefotos.com/92bdfd71f22e4868c2dee26c4bc04ec1o.png)
 
-![](https://subefotos.com/ver/?75689236611dde9b4c1cd1ceaee130c8o.png)
+![](https://fotos.subefotos.com/75689236611dde9b4c1cd1ceaee130c8o.png)
 
 ## Entorno de desarrollo <a name="id7"></a>
 
@@ -299,11 +299,11 @@ Para la gestión del código fuente se tomó la decisión en común con el resto
 A continuación explicaremos los procesos que hemos seguido de trabajo gracias a las herramientas que nos facilita GitHub para trabajar como equipo: 
 En primer lugar disponemos de nuestro panel de proyecto, donde con un vistazo rápido se pueden ver las tareas disponibles junto con el estado en el que se encuentran en cada momento. 
 
-![](https://subefotos.com/ver/?238b33ad5f4ba3152f9f3b3cd34786f1o.png)
+![](https://fotos.subefotos.com/238b33ad5f4ba3152f9f3b3cd34786f1o.png)
 
 Esta pantalla es muy útil ya que en todo momento cualquier miembro del equipo puede acceder y ver rápidamente cual es el estado del proyecto en todo momento, así como gestionares sus propias tareas según sus necesidades y sus preferencias. Se tomó como decisión común que la mejor manera de trabajar sería gestionando las ramas todos por igual, es decir, que todas las ramas que se creasen fuesen según la funcionalidad a implementar en cada momento, así si algún miembro del equipo quiere obtener una parte del código que aun no está lo suficientemente refinada como para subirla a la rama principal, pueda de un simple vistazo buscar por nombre cual es la rama en la que se encuentra el código que busca. En la siguiente imagen se pueden ver algunas de las ramas del proyecto que siguen este patrón de rama por funcionalidad.
 
-![](https://subefotos.com/ver/?3e8fcb51a9dda19207d45c4e07deb14do.png)
+![](https://fotos.subefotos.com/3e8fcb51a9dda19207d45c4e07deb14do.png)
 
 Dentro del trabajo de cada usuario en su rama, era importante poner en común una plantilla a la hora de subir el trabajo desde local hacia el repositorio. Esto se hace a través de unos commits controlados desde el principio, para que en todo momento si hubiese algún fallo se pudiese revertir fácilmente sabiendo que ocurre en cada commit sin importar quién sea el autor. A continuación vamos a ver una guía interactiva sobre como se realizaría un commit bajo esta normativa:
 
@@ -317,7 +317,7 @@ Este es el comando que seguiríamos para realizar un commit en nuestro proyecto,
 Podemos ver muchos ejemplos en el repositorio de nuestro proyecto accediendo a [este enlace](https://github.com/decide-moltres/decide-visualizacion/commits/master)
 En la siguiente imagen también dejamos algunos ejemplos de esto mismo:
 
-![](https://subefotos.com/ver/?f4ac4cd645b1ac03d113467ce97ef01bo.png)
+![](https://fotos.subefotos.com/f4ac4cd645b1ac03d113467ce97ef01bo.png)
 
 Una vez esto, deberíamos ejecutar el siguiente comando:
 git push origin “nombre de la rama en la que hemos hecho el commit”. Y así subiríamos los cambios del local a nuestra rama en el repositorio. 
@@ -448,7 +448,7 @@ Una vez que todo esto esté  completo, la entrega habrá sido realizada con éxi
 Para realizar un cambio de funcionalidad en nuestro proyecto lo primero que se debe de hacer, antes de nada, es buscar una funcionalidad que mejore nuestra aplicación y que con las herramientas de las que disponemos sea factible su realización. 
 A continuación, debemos resumir toda la información que conocemos de esa nueva funcionalidad en una incidencia con una plantilla de la cual disponemos en nuestro repositorio de código en Github.
 
-![](https://subefotos.com/ver/?24ee6249cf5e11076ee9437a7d02f0dfo.png)
+![](https://fotos.subefotos.com/24ee6249cf5e11076ee9437a7d02f0dfo.png)
 
 Rellenando esta información puede facilitar mucho el trabajo de la persona que se encargue de integrar la nueva funcionalidad en el proyecto.
 Tras rellenar la incidencia correspondiente no se nos debe olvidar añadirle las distintas “etiquetas” que sirven para diferenciar ciertos aspectos de la incidencia. En nuestro caso serían:
