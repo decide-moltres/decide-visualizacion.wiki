@@ -77,35 +77,48 @@ Para ofrecer un punto de entrada conocido para todos los subsistemas existe el l
 
 Cómo bien hemos mencionado anteriormente, el módulo de visualización se encarga de coger los datos obtenidos tras el post procesado y mostrarlos de una forma gráfica y entendible, mediante tablas, gráficas, o diferentes herramientas visuales. De la misma manera también tendrá que ofrecer la generación de informes de estos resultados. Es por ello que tras diferentes reuniones decidimos implementar los siguientes cambios al proyecto principal:
 
-1. Exportación de los resultados de la votación a PDF: Se permite al usuario la opción de descargar los resultados de la votación que esté visualizando a formato PDF. Esto se hace de una forma sencilla y con una interfaz amigable a través de un botón. 
-2. Exportación de los resultados a PNG: Se permite al usuario la opción de descargar los resultados de la votación que esté visualizando a formato PNG. Esto se hace de una forma sencilla y con una interfaz amigable a través de un botón.
-3. Exportación de los resultados a EXCEL: Se permite al usuario la opción de descargar los resultados de la votación que esté visualizando a formato EXCEL. Esto se hace de una forma sencilla y con una interfaz amigable a través de un botón.
-4. Compartir los resultados a través de Twitter: Se permite al usuario la opción de compartir los resultados de la votación a través de Twitter de forma sencilla a través de un botón.
-5. Compartir los resultados a través de Facebook: Se permite al usuario la opción de compartir los resultados de la votación a través de Facebook de forma sencilla a través de un botón.
-6. Compartir los resultados a través de Reddit: Se permite al usuario la opción de compartir los resultados de la votación a través de Reddit de forma sencilla a través de un botón.
-7. Implementación de gráficas: Implementación de gráficas para la visualización de votos. Actualmente hemos implementado gráficas de barras y gráficas de donuts que permiten al usuario una visualización mucho más sencilla y agradable de los resultados de la votación. 
-8. Implementación de una página de ayuda “Contáctanos”: creación de una página de ayuda para que los usuarios puedan fácilmente contactar con el equipo de desarrollo en caso de que necesiten ayuda. 
-9. Implementación de una página informativa “Sobre nosotros”: creación de una página informativa con toda la información sobre DECIDE y sobre el equipo de desarrollo.
-10. Implementación de un modo de alto contraste: Implementación visual de un modo para daltónicos en la aplicación. Este será accesible a través de un botón que permitirá mediante un simple click cambiar todos los colores y la estética de la página web para hacerla visible para daltónicos.
-11. Implementación de un modo oscuro: Implementación visual de un modo oscuro para la página web. Este será accesible a través de un botón que permitirá mediante un simple click cambiar todos los colores y la estética de la página web para adaptarla a tonos más oscuros que permitirán que no dañe visualmente a los usuarios de noche, haciendo la experiencia de uso más grata. 
-12. Creación de CSS para la página de visualización: Implementación completa para toda la página de un CSS que permita que la experiencia de usuario sea lo más grata posible. Gracias a este, se dispone de una interfaz amigable y agradable a la vista,.
-13. Implementación de CSS responsive: Implementación a mejorar. Se intenta hacer que la página sea lo más responsive posible con diferentes resoluciones y dispositivos. 
-14. Traducción de la aplicación Español-Inglés: Traducción de toda la página al inglés para así facilitar a los usuarios un idioma internacional además del español.
+**1. Exportación de los resultados de la votación a PDF:** Se permite al usuario la opción de descargar los resultados de la votación que esté visualizando a formato PDF. Esto se hace de una forma sencilla y con una interfaz amigable a través de un botón. 
+
+**2. Exportación de los resultados a PNG:** Se permite al usuario la opción de descargar los resultados de la votación que esté visualizando a formato PNG. Esto se hace de una forma sencilla y con una interfaz amigable a través de un botón.
+
+**3. Exportación de los resultados a EXCEL:** Se permite al usuario la opción de descargar los resultados de la votación que esté visualizando a formato EXCEL. Esto se hace de una forma sencilla y con una interfaz amigable a través de un botón.
+
+**4. Compartir los resultados a través de Twitter:** Se permite al usuario la opción de compartir los resultados de la votación a través de Twitter de forma sencilla a través de un botón.
+
+**5. Compartir los resultados a través de Facebook:** Se permite al usuario la opción de compartir los resultados de la votación a través de Facebook de forma sencilla a través de un botón.
+
+**6. Compartir los resultados a través de Reddit:** Se permite al usuario la opción de compartir los resultados de la votación a través de Reddit de forma sencilla a través de un botón.
+
+**7. Implementación de gráficas:** Implementación de gráficas para la visualización de votos. Actualmente hemos implementado gráficas de barras y gráficas de donuts que permiten al usuario una visualización mucho más sencilla y agradable de los resultados de la votación. 
+
+**8. Implementación de una página de ayuda “Contáctanos”:** creación de una página de ayuda para que los usuarios puedan fácilmente contactar con el equipo de desarrollo en caso de que necesiten ayuda. 
+
+**9. Implementación de una página informativa “Sobre nosotros”:** creación de una página informativa con toda la información sobre DECIDE y sobre el equipo de desarrollo.
+
+**10. Implementación de un modo de alto contraste:** Implementación visual de un modo para daltónicos en la aplicación. Este será accesible a través de un botón que permitirá mediante un simple click cambiar todos los colores y la estética de la página web para hacerla visible para daltónicos.
+
+**11. Implementación de un modo oscuro:** Implementación visual de un modo oscuro para la página web. Este será accesible a través de un botón que permitirá mediante un simple click cambiar todos los colores y la estética de la página web para adaptarla a tonos más oscuros que permitirán que no dañe visualmente a los usuarios de noche, haciendo la experiencia de uso más grata. 
+
+**12. Creación de CSS para la página de visualización:** Implementación completa para toda la página de un CSS que permita que la experiencia de usuario sea lo más grata posible. Gracias a este, se dispone de una interfaz amigable y agradable a la vista.
+
+**13. Implementación de CSS responsive:** Implementación a mejorar. Se intenta hacer que la página sea lo más responsive posible con diferentes resoluciones y dispositivos. 
+
+**14. Traducción de la aplicación Español-Inglés:** Traducción de toda la página al inglés para así facilitar a los usuarios un idioma internacional además del español.
 
 ## Visión global del proceso de desarrollo
 
 A la hora de abordar el desarrollo del proyecto debemos diferenciar las diferentes fases que hemos seguido según el acuerdo de planificación que se elaboró de primera instancia. Para definir este proceso vamos a dividirlo en las diferentes etapas de las que se compone, explicando cada una de ellas y a su vez enlazándolas con la solución tecnológica utilizada para las mismas. 
 
-1. Reuniones: Para comenzar el desarrollo del proyecto se plantean diferentes reuniones dónde se decidirán cuáles serán los incrementos que van a desarrollarse y la división de los mismos en tareas a ser asignadas a los diferentes miembros del equipo. Estas reuniones son de vital importancia, ya que todos los miembros deben asistir para ponerse de acuerdo en qué cosas serán posibles de realizar y cuales no, dependiendo del tiempo y de los recursos disponibles. Estas reuniones se han llevado a cabo de forma presencial y virtual, haciendo uso de dos herramientas de comunicación: Skype y Discord. Para más información de estas reuniones se puede consultar el Diario del equipo, situado en la wiki del repositorio, dónde podrán ver con mayor precisión las decisiones que se tomaron.
-2. Creación de las Issues: Una vez decididos los incrementos a realizar, se llevará a cabo la creación de los mismos en el repositorio de GitHub asociado al equipo de trabajo. Para ello se dispone de una plantilla generada de forma conjunta por el grupo, para que todas las tareas estén estructuradas de la misma manera y sea más fácil su entendimiento. La plantilla consta de la siguiente información: Se deberá introducir un título que resuma bien la tarea a realizar. De igual manera será necesaria una descripción breve sobre la tarea que se va a llevar a cabo. De manera opcional podrá seleccionar las herramientas que van a necesitar para el desarrollo de la tarea así como cualquier información adicional que pueda ser de ayuda. Junto con la creación de la plantilla también se crearon diferentes etiquetas para clasificar con mayor exactitud tanto el tipo de la tarea como el estado en el que se encuentra en cada momento.
+1. **Reuniones:** Para comenzar el desarrollo del proyecto se plantean diferentes reuniones dónde se decidirán cuáles serán los incrementos que van a desarrollarse y la división de los mismos en tareas a ser asignadas a los diferentes miembros del equipo. Estas reuniones son de vital importancia, ya que todos los miembros deben asistir para ponerse de acuerdo en qué cosas serán posibles de realizar y cuales no, dependiendo del tiempo y de los recursos disponibles. Estas reuniones se han llevado a cabo de forma presencial y virtual, haciendo uso de dos herramientas de comunicación: Skype y Discord. Para más información de estas reuniones se puede consultar el Diario del equipo, situado en la wiki del repositorio, dónde podrán ver con mayor precisión las decisiones que se tomaron.
+2. **Creación de las Issues:** Una vez decididos los incrementos a realizar, se llevará a cabo la creación de los mismos en el repositorio de GitHub asociado al equipo de trabajo. Para ello se dispone de una plantilla generada de forma conjunta por el grupo, para que todas las tareas estén estructuradas de la misma manera y sea más fácil su entendimiento. La plantilla consta de la siguiente información: Se deberá introducir un título que resuma bien la tarea a realizar. De igual manera será necesaria una descripción breve sobre la tarea que se va a llevar a cabo. De manera opcional podrá seleccionar las herramientas que van a necesitar para el desarrollo de la tarea así como cualquier información adicional que pueda ser de ayuda. Junto con la creación de la plantilla también se crearon diferentes etiquetas para clasificar con mayor exactitud tanto el tipo de la tarea como el estado en el que se encuentra en cada momento.
 
 ![](https://fotos.subefotos.com/bc7728eac12c6035b59946ec27633889o.png)
 
-3. Creación de ramas: Una vez las tareas ya estén creadas y asignadas se procederá a trabajar individualmente en cada tarea. Cada miembro del equipo creará su propia rama dependiendo la funcionalidad en la que esté trabajando en cada momento. Esto es muy útil ya que protege al proyecto frente a posibles errores durante el desarrollo, y al estar divididos por funcionalidades facilita a los miembros del equipo el poder acceder a cualquier rama en caso de necesitar una parte del código en concreto. Una vez creada la rama y se empiece a trabajar en la tarea, se deberá cambiar el estado de la tarea mediante las etiqueta, ya que esta pasará de ser “nueva” a estar “en progreso”. En las siguientes imágenes se puede ver tanto la diferencia de estados en las tareas, así como algunas de las diferentes ramas creadas a lo largo del desarrollo del proyecto.  De igual manera, toda la información acerca de estas tareas se puede ver en gestión de incidencias.
+3. **Creación de ramas:** Una vez las tareas ya estén creadas y asignadas se procederá a trabajar individualmente en cada tarea. Cada miembro del equipo creará su propia rama dependiendo la funcionalidad en la que esté trabajando en cada momento. Esto es muy útil ya que protege al proyecto frente a posibles errores durante el desarrollo, y al estar divididos por funcionalidades facilita a los miembros del equipo el poder acceder a cualquier rama en caso de necesitar una parte del código en concreto. Una vez creada la rama y se empiece a trabajar en la tarea, se deberá cambiar el estado de la tarea mediante las etiqueta, ya que esta pasará de ser “nueva” a estar “en progreso”. En las siguientes imágenes se puede ver tanto la diferencia de estados en las tareas, así como algunas de las diferentes ramas creadas a lo largo del desarrollo del proyecto.  De igual manera, toda la información acerca de estas tareas se puede ver en gestión de incidencias.
 
 ![](https://subefotos.com/ver/?e17e5d0771d52fea7c81641c6776c89eo.png)
 
-4. Desarrollo de la funcionalidad:  Una vez la rama ya esté activa, cada miembro trabajará individualmente en su rama desarrollando la funcionalidad correspondiente. Algo importante en esta fase del proceso serán los commits, ese decir, las diferentes subidas que se van realizando a la rama para tener el código en el repositorio. Siguiendo el manual de buenas prácticas,  los commits son una parte muy importante, ya que según cómo se realicen estos, será más fácil o más complejo entender que se está aportando con cada subida. Es por ello que también consideramos crear una plantilla para los commits, que consta de lo siguiente:
+4. **Desarrollo de la funcionalidad:**  Una vez la rama ya esté activa, cada miembro trabajará individualmente en su rama desarrollando la funcionalidad correspondiente. Algo importante en esta fase del proceso serán los commits, ese decir, las diferentes subidas que se van realizando a la rama para tener el código en el repositorio. Siguiendo el manual de buenas prácticas,  los commits son una parte muy importante, ya que según cómo se realicen estos, será más fácil o más complejo entender que se está aportando con cada subida. Es por ello que también consideramos crear una plantilla para los commits, que consta de lo siguiente:
 
 ![](https://fotos.subefotos.com/86334c7049c53b2702b78e3dafceab2do.png)
 
@@ -118,13 +131,13 @@ A la hora de abordar el desarrollo del proyecto debemos diferenciar las diferent
 
 Haremos especial hincapié en la versión, ya que se decidió organizar los commits según la versión en la que se estuviese trabajando a través de 3 cifras, dónde la primera refleja un cambio muy significativo de código, la segunda cifra un cambio normal y la tercera un cambio pequeño. 
 
-5. Pull-request: Una vez finalizado todo el trabajo y completada la tarea en la rama, se deberá solicitar un pull-request para realizar un merge entre la rama de desarrollo y la rama master. Una vez la pull-request sea realizada, un miembro del equipo deberá revisarla y aceptarla. En caso de que algún miembro encuentre un error en la subida a master, se deberá proceder a la gestión de errores, creando una y asignándola a otro miembro del equipo. 
+5. **Pull-request:** Una vez finalizado todo el trabajo y completada la tarea en la rama, se deberá solicitar un pull-request para realizar un merge entre la rama de desarrollo y la rama master. Una vez la pull-request sea realizada, un miembro del equipo deberá revisarla y aceptarla. En caso de que algún miembro encuentre un error en la subida a master, se deberá proceder a la gestión de errores, creando una y asignándola a otro miembro del equipo. 
 
-6. Travis:  Una vez se haya hecho el merge a master, gracias a la herramienta Travis que tenemos configurada para que se active cada vez que se realice un merge a master, se realizará un análisis para comprobar la seguridad de la subida que se acaba de realizar. Travis-CI es un sistema de Integración Continua, gratuita para proyectos Open Source y de pago para proyectos privados. Se integra sin problemas con GitHub y automáticamente ejecuta el pipeline definido en cada push o pull requests. Testea y buildea aplicaciones escritas en Ruby, Node, Objective-C, Go, Java, C# y F#, entre otras (que corran en Linux). En nuestro caso, Travis lanzará todos los tests de los que se disponga y seguidamente se volverán a lanzar realizando un coverage de toda la aplicación. Si esto no desencadena ningún error, Travis avisará a Codacy y a Heroku, que seguirán con el proceso.
+6. **Travis:**  Una vez se haya hecho el merge a master, gracias a la herramienta Travis que tenemos configurada para que se active cada vez que se realice un merge a master, se realizará un análisis para comprobar la seguridad de la subida que se acaba de realizar. Travis-CI es un sistema de Integración Continua, gratuita para proyectos Open Source y de pago para proyectos privados. Se integra sin problemas con GitHub y automáticamente ejecuta el pipeline definido en cada push o pull requests. Testea y buildea aplicaciones escritas en Ruby, Node, Objective-C, Go, Java, C# y F#, entre otras (que corran en Linux). En nuestro caso, Travis lanzará todos los tests de los que se disponga y seguidamente se volverán a lanzar realizando un coverage de toda la aplicación. Si esto no desencadena ningún error, Travis avisará a Codacy y a Heroku, que seguirán con el proceso.
 
-7. Codacy:  Codacy es una herramienta que nos proporciona una plataforma de análisis automatizado de código, capaz de integrarse con múltiples repositorios y servicios como GitHub, Bitbucket, Slack o Jira, de forma que no solo nos permite ver la calidad de nuestros proyectos sino gestionar desde un único lugar las tareas a realizar para mejorar o solucionar incidencias detectadas por la herramienta. Codacy realizará un informe completo de la aplicación, analizando los resultados obtenidos. Esto es de gran utilidad, ya que podremos analizar la calidad de nuestro código junto con mucha más información como commits, lineas de código, etc.
+7. **Codacy:**  Codacy es una herramienta que nos proporciona una plataforma de análisis automatizado de código, capaz de integrarse con múltiples repositorios y servicios como GitHub, Bitbucket, Slack o Jira, de forma que no solo nos permite ver la calidad de nuestros proyectos sino gestionar desde un único lugar las tareas a realizar para mejorar o solucionar incidencias detectadas por la herramienta. Codacy realizará un informe completo de la aplicación, analizando los resultados obtenidos. Esto es de gran utilidad, ya que podremos analizar la calidad de nuestro código junto con mucha más información como commits, lineas de código, etc.
 
-8. Heroku: Heroku es una plataforma como servicio de computación en la nube que soporta distintos lenguajes de programación. Ésta nos ofrece servicios de servidores y redes administrados por Heroku en donde se pueden alojar aplicaciones de diferentes lenguajes de programación como Python, Java, PHP y más. Tras el análisis de Travis, si todo ha funcionado correctamente, la aplicación será desplegada a través de Heroku y podremos acceder a ella para completar así el proceso de desarrollo. 
+8. **Heroku:** Heroku es una plataforma como servicio de computación en la nube que soporta distintos lenguajes de programación. Ésta nos ofrece servicios de servidores y redes administrados por Heroku en donde se pueden alojar aplicaciones de diferentes lenguajes de programación como Python, Java, PHP y más. Tras el análisis de Travis, si todo ha funcionado correctamente, la aplicación será desplegada a través de Heroku y podremos acceder a ella para completar así el proceso de desarrollo. 
 
 ## Gestión de incidencias
 
@@ -241,5 +254,176 @@ Para la exportación del pdf, hemos utilizado la librería de jsPDF. Luego, para
 Para la gestión del código fuente se tomó la decisión en común con el resto de módulos de utilizar GitHub. Como el proyecto de subdivide en diferentes módulos cada uno formado por un equipo diferente, cada equipo dispone de su propio repositorio de GitHub en el que trabajar en el desarrollo de su módulo, a la vez que se dispone de un repositorio común dónde se realiza la integración de todos los módulos. 
 A continuación explicaremos los procesos que hemos seguido de trabajo gracias a las herramientas que nos facilita GitHub para trabajar como equipo: 
 En primer lugar disponemos de nuestro panel de proyecto, donde con un vistazo rápido se pueden ver las tareas disponibles junto con el estado en el que se encuentran en cada momento. 
+
+![](https://subefotos.com/ver/?238b33ad5f4ba3152f9f3b3cd34786f1o.png)
+
+Esta pantalla es muy útil ya que en todo momento cualquier miembro del equipo puede acceder y ver rápidamente cual es el estado del proyecto en todo momento, así como gestionares sus propias tareas según sus necesidades y sus preferencias. 
+Se tomó como decisión común que la mejor manera de trabajar sería gestionando las ramas todos por igual, es decir, que todas las ramas que se creasen fuesen según la funcionalidad a implementar en cada momento, así si algún miembro del equipo quiere obtener una parte del código que aun no está lo suficientemente refinada como para subirla a la rama principal, pueda de un simple vistazo buscar por nombre cual es la rama en la que se encuentra el código que busca. En la siguiente imagen se pueden ver algunas de las ramas del proyecto que siguen este patrón de rama por funcionalidad.
+
+![](https://subefotos.com/ver/?3e8fcb51a9dda19207d45c4e07deb14do.png)
+
+Dentro del trabajo de cada usuario en su rama, era importante poner en común una plantilla a la hora de subir el trabajo desde local hacia el repositorio. Esto se hace a través de unos commits controlados desde el principio, para que en todo momento si hubiese algún fallo se pudiese revertir fácilmente sabiendo que ocurre en cada commit sin importar quién sea el autor. A continuación vamos a ver una guía interactiva sobre como se realizaría un commit bajo esta normativa:
+
+Para elegir la rama hacia la que queremos hacer el commit sería tan fácil como hacer:
+
+**git status:** Para ver cuales son los archivos que hemos modificado en local y que se van a hacer con nuestro próximo **commit. git add nombrearchivo o git add . **: Mediante estos comandos seleccionamos los archivos que queremos subir al repositorio, con git add . estaríamos seleccionado todos los archivos que nos han aparecido tras realizar git status.  **git commit -m “#XX | Título del commit | X.X.X | Tipo de commit” -m “Descripción del commit”** 
+
+Este es el comando que seguiríamos para realizar un commit en nuestro proyecto, que sigue la siguiente plantilla: 
+#XX: Id de la tarea asociada al commit
+X.X.X: Versión de la subida a realizar
+Podemos ver muchos ejemplos en el repositorio de nuestro proyecto accediendo a este enlace: https://github.com/decide-moltres/decide-visualizacion/commits/master
+En la siguiente imagen también dejamos algunos ejemplos de esto mismo:
+
+![](https://subefotos.com/ver/?f4ac4cd645b1ac03d113467ce97ef01bo.png)
+
+Una vez esto, deberíamos ejecutar el siguiente comando:
+git push origin “nombre de la rama en la que hemos hecho el commit”. Y así subiríamos los cambios del local a nuestra rama en el repositorio. 
+Otra parte importante referente a la gestión del código serían las Pull-Request, que es la acción de validar un código cuando una rama se va a mergear con otra. Estas validaciones son importantes para la seguridad del código y del repositorio, y así proteger la rama principal de posibles pérdidas o conflictos. Las Pull-Request las realizaremos con frecuencia cada vez que queramos subir nuestros cambios a la rama principal o master. Una vez que hagamos la Pull-Request nos aparecerán, si procede, diferentes conflictos que tendremos que arreglar manualmente antes de poder proceder con la subida. Una vez que sea aceptada, en este proceso de validación, se utilizarán herramientas externas a GitHub como Travis, que validará la veracidad del código y valorará si se puede realizar el despliegue a través de Heroku. Es importante mencionar la responsabilidad del desarrollado a la hora de realizar una Pull-Request, ya que el resto del equipo podrá ver el nombre que queremos poner al Commit de esta, e implica que nuestra rama acabará siendo una con la rama principal master. 
+
+Revertir cambios en local es mucho más sencillo con diferentes comandos como git reset, pero una vez que están subidos al repositorio puede ser algo más tedioso. Mediante el comando git log —oneline podemos ver fácilmente los commits que han sido realizados en una rama junto con la id del commit, lo cual es realmente útil en caso de necesitar revertirlo o modificarlo, es por ello la importancia de seguir la plantilla estipulada a la hora de realizar los commits, para que todos los miembros del equipo puedan reconocer con facilidad cual es el commit que buscan. 
+Para finalizar con esta explicación sobre gestión del código fuente, menciona que el proceso de subida de código hacia el repositorio general del proyecto dónde se unen todos los módulos será el mismo, mediante una Pull-Request que nos informará si se deben realizar cambios frente a los posibles conflictos que aparezcan. Al ser un proyecto grande con diferentes equipos trabajando será importante llevar una buena gestión de la integración continua que asegure que la unión del código será segura y práctica, y no supondrá una carga de esfuerzo manual muy grande por tener que resolver demasiados conflictos. 
+
+## Gestión de la construcción e integración continua
+
+Desde el principio de la asignatura, todos los miembros del equipo de Decide-moltres-visualización estuvimos de acuerdo en integrarnos con los demás equipos de decide-moltres. Otra cosa que teníamos clara todos los equipos es que para que esta integración pudiese realizarse con éxito, tendríamos que utilizar la herramienta de GitHub.
+GitHub es una forja para alojar proyectos utilizando el sistema de control de versiones Git. Se utiliza principalmente para la creación de código fuente de programas de ordenador. El software que opera GitHub fue escrito en Ruby on Rails.
+Es por ello, que en un principio creamos una organización, decide-moltres, con la que hicimos un “folk” del repositorio que se nos había proporcionado desde la asignatura (https://github.com/EGCETSII/decide). Una vez hecho este Folk, creamos distintos repositorios en la organización, uno para cada módulo (cabina, votación, auth, visualización…). La dirección de la organización es https://github.com/decide-moltres.
+Una vez que cada equipo tuvo su repositorio, comenzamos a trabajar. Nuestro repositorio de visualización es https://github.com/decide-moltres/decide-visualizacion . Lo primero que hicimos fue realizar las plantillas de incidencias, con motivo de facilitar la correcta incorporación de cada miembro del equipo a esta integración y también para que todos supiésemos qué y cómo escribir cada una de estas incidencias.
+Después, tuvimos una reunión en la que nos dividimos qué íbamos a hacer cada uno. Comenzamos con la configuración del proyecto, y, una vez hecha esta configuración, empezar la implementación de las diversas cosas que habíamos pensado como: creación de gráficas que visibilicen los resultados, creación de un css más amigable al usuario, implementación de una exportación de los resultados y estas gráficas tanto a PDF como a Excel, traducción de la página principal, creación de una página que facilite el contacto del usuario con los desarrolladores y otra que presente a cada miembro de decide-moltres.
+El proceso de creación de una incidencia depende del tipo que sea. A continuación, explicamos qué contiene cada una de ellas:
+
+_Tarea:_
+_**Descripción breve de la tarea a realizar**_
+
+_Descripción resumida que explique que hay que implementar._
+
+_**Indique, si es posible, con que herramientas se podría realizar esta tarea**_
+
+_Enumere las herramientas_
+
+_**Contenido adicional**_
+
+_Añádase en caso necesario._
+
+_Incidencia de error:_
+
+_**Descripción del problema**_
+
+_Breve descripción del problema encontrado._
+
+_**Pasos seguidos para reproducir el error**_
+
+_Los pasos a seguir son:_
+
+_1. Usted va a '....'_
+_2. Clica '....'_
+_3. Baje '....'_
+_4. Mire_
+
+_**Resultado deseado tras corregir el error**_
+_Reasumen del resultado que debemos obtener al arreglar el error._
+
+_**Pantallazos**_
+_Si es posible, adjuntar pantallazos del error._
+
+_**Información de la maquina utilizada: **_
+ _- Sistema operativo:_
+ _- Buscador usado:_
+ _- Versión del sistema operativo:_
+
+_**Posible solución**_
+_Explique resumidamente una o varias posibles soluciones._
+
+_Al TERMINAR LA INCIDENCIA BORRE LAS SIGUIENTES LÍNEAS_
+_**RECUERDE AÑADIR: **_
+_- ¡¡¡Añadir un estado a la incidencia con las etiquetas!!!_
+_- ¡¡¡Añadir una prioridad a la incidencia con las etiquetas!!!_
+_- ¡¡¡Añadir un tipo a la incidencia con las etiquetas!!!¡¡¡Asignar la incidencia a una persona y al proyecto!!!_
+
+
+Una vez creada la incidencia correspondiente, esta es asignada a uno de los miembros del equipo, además de colocársele una serie de etiquetas: 
+
+**Estado**: que puede ser Nueva, En proceso, Terminada
+
+**Prioridad**: que puede ser Alta, Media o Baja
+
+Según si es una incidencia de tarea o de conflicto:
+
+Si es de tarea, la etiqueta Tipo: que puede ser Configuración, Implementación o Prueba.
+Si es de conflicto, la etiqueta Tipo: que puede ser Funcionalidad, Prueba o Visual.
+
+Después de colocar las etiquetas, debe indicarse a qué proyecto pertenece la incidencia, en nuestro caso pertenece a decide-moltres-visualización.
+Y, por último, se indica la milestone a la que pertenece, que, según la asignatura, puede ser M1, M2, M3 y M4.
+Una vez creadas las incidencias, se empieza a trabajar. Para ello, se crea una rama acorde en la que cada miembro trabaja.
+A la hora de realizar commits tanto al repositorio propio como a la rama correspondiente a cada tarea, seguimos el siguiente patrón:
+#NúmeroDeIncidenciaAsociada Nombre del commit | Versión | Tipo (Funcionalidad, Configuración o Prueba)
+Después del commit, que será siempre en nuestra rama (en la que estemos trabajando), desde Github.com realizamos un pull request a máster.
+Esto es así puesto que el comando $ git merge, nunca nos funcionó como debería. Por ello, nos vimos obligados a utilizar la herramienta de pull request, que nos permite, tanto comprobar cómo va Travis como los posibles conflictos que haya con la rama máster.
+Travis-CI es un sistema de Integración Continua, gratuita para proyectos Open Source y de pago para proyectos privados. Se integra sin problemas con GitHub y automáticamente ejecuta el pipeline definido en cada push o pull requests. Testea y buildea aplicaciones escritas en Ruby, Node, Objective-C, Go, Java, C# y F#, entre otras (que corran en Linux).
+Una vez solucionados los conflictos y terminado el proceso de Travis, se sube todo a la rama principal.
+
+## Gestión de liberaciones, despliegues y entrega
+
+## Ejercicio de propuesta de cambio
+
+Para realizar un cambio de funcionalidad en nuestro proyecto lo primero que se debe de hacer, antes de nada, es buscar una funcionalidad que mejore nuestra aplicación y que con las herramientas de las que disponemos sea factible su realización. 
+A continuación, debemos resumir toda la información que conocemos de esa nueva funcionalidad en una incidencia con una plantilla de la cual disponemos en nuestro repositorio de código en Github.
+
+![](https://subefotos.com/ver/?24ee6249cf5e11076ee9437a7d02f0dfo.png)
+
+Rellenando esta información puede facilitar mucho el trabajo de la persona que se encargue de integrar la nueva funcionalidad en el proyecto.
+Tras rellenar la incidencia correspondiente no se nos debe olvidar añadirle las distintas “etiquetas” que sirven para diferenciar ciertos aspectos de la incidencia. En nuestro caso serían:
+
+* Etiquetas de estado: sirven para medir en que momento se encuentra la implementación de la funcionalidad. Puede ser nueva (no se ha iniciado), en proceso (se está implementando en este momento) o terminada si la funcionalidad ya está acabada.
+* Etiquetas de prioridad: esta etiqueta sirve para medir la importancia de realizar esa implementación. Si ponemos la prioridad Alta quiere decir que la implementación se debe realizar en un periodo de tiempo corto, prioridad Media quiere decir que hay que hacerla, pero no para un periodo corto de tiempo y Baja quiere decir que la tarea se debe de realizar antes de que se llegue a la fecha fin del proyecto, pero sin darle una importancia muy alta.
+* Etiquetas de conflicto: estas etiquetas sirven para diferenciar el tipo de error que nos hemos encontrado durante el testeo de la aplicación y por tanto hemos realizado una incidencia añadiendo esta etiqueta. En nuestro caso tenemos una para un error en las pruebas, para un error visual y para un error de funcionalidad.
+* Etiquetas de tareas: estas etiquetas sirven para diferenciar el tipo de tarea, es decir, el tipo de implementación que debemos realizar. Las podemos diferenciar entre tareas de configuración, tareas de implementación y tareas relacionadas con las pruebas.
+
+![](https://fotos.subefotos.com/bc7728eac12c6035b59946ec27633889o.png)
+
+Cuando nuestra incidencia esté completa también es importante acordarse de asignársela a una persona (solo una) al mismo tiempo que le asignas el proyecto de GitHub donde vamos a poder ver esa incidencia y el Milestone correspondiente al que se va a añadir.
+Con todo esto ya tenemos nuestra incidencia subida a Github. A continuación, la persona que tiene asignada esta incidencia deberá de leer la incidencia detenidamente y empezar a realizar los cambios en su IDE. En nuestro caso tenemos una maquina virtual en Ubuntu con visual estudio instalado la cual usamos para implementar los cambios de decide.
+Antes de nada, para que no haya conflictos en el repositorio nos vamos a la rama Master y continuación desde master creamos una nueva rama en donde iremos subiendo nuestra implementación. Escribimos los siguientes comandos en la terminal de comandos de Ubuntu:
+
+* git status (comprobamos donde estamos)
+* git checkout master (nos cambiamos a la rama master)
+* git status (confirmamos el cambio de rama)
+* git pull (actualizamos la rama master a su ultima versión para no tener conflictos)
+* git branch -b nombreNuevaRama (creamos la rama nombreNuevaRama)
+* git checkout nombreNuevaRama (nos movemos a la nueva rama creada)
+* git status (confirmamos el cambio de rama)
+
+Con estos comandos ya tenemos nuestra rama en local para realizar cambios.
+Vamos a dirigirnos al repositorio de github y en nuestro proyecto podemos poner la incidencia con el estado de “En proceso” para empezar a codificar la implementación que debemos hacer.
+Cuando tengamos una parte del código escrito y funcional y vemos que tiene sentido subirlo a GitHub debemos usar los siguientes comandos:
+
+* git status (además de decirnos en que rama estamos también podemos ver con este comando que archivos hemos modificado)
+* git add . (añadimos todos los cambios realizados al commit que vamos a subir a github, en su defecto si no queremos subir todo podemos hacer git add urlArchivoQueQueramos y así subir solo algunos archivos en concreto)
+* git commit -m “Titulo del commit” -m “cuerpo del commit”
+(**) es importante recalcar que el titulo del commit debe de cumplir la plantilla para commits que el grupo haya acordado
+* git push origin nombredeLaRama (así subimos a la rama que queramos los cambios implementados)
+
+Esta lista de comandos la repetimos tantas veces como queramos subir una actualización al repositorio de GitHub.
+Finalmente, cuando toda la implementación esté realizada y todo el código este subido a la rama correspondiente debemos de unir nuestra rama con la de master. Ya se con el git merge o con un pull request hacia master. De las dos formas (si se diera el caso) podemos encontrar conflictos los cuales tenemos que solucionar con la ayuda de GitHub. Cuando los conflictos estén resueltos las dos ramas se fusionarán y quedara la unión de estas en la rama master. 
+Nos dirigimos a la rama master y nos traemos los cambios para comprobar que no ha surgido ningún problema, si esto es así podemos ir a nuestra incidencia asignada, poner su estado en “Terminada” y cerrarla para que los demás integrantes del grupo sepan que has terminado tu tarea.
+
+## Conclusión y trabajo futuro
+
+Tras haber finalizado con el desarrollo del proyecto, todos los miembros del equipo en conjunto hemos elaborado las siguientes conclusiones: 
+
+Nos sentimos agradecidos por haber ganado la experiencia, no solo de aprender a trabajar por primera vez en un proyecto con tantos equipos implicados, dónde la comunicación es vital tanto con los miembros de tu propio equipo tanto con el resto de módulos, si no que también hemos aprendido a utilizar diferentes tecnologías nuevas en las que no teníamos tanta experiencia como pueden ser Heroku, Travis, Codacy, Django, etc.
+
+Sentimos que todo lo aprendido nos va a ser realmente útil ya que se asemeja mucho a lo que nos encontraremos una vez que salgamos al mercado laboral, y por lo tanto haber obtenido esta experiencia nos facilitará el proceso de adaptación a alguna empresa cuando demos nuestros primeros pasos.
+
+También hemos aprendido de nuestros errores, dándonos cuenta de la importancia de establecer unas fechas límites de entrega a la hora de integrarnos con el resto de grupos, ya que uno de nuestros problemas principales ha sido la independencia con la que se ha tratado cada uno de los módulos, no teniendo en común ninguna herramienta como podría ser Trello para establecer en común unos deadlines para mantener una cohesión mucho mayor entre los propios módulos. Esto se ha reflejado en mucha integración dentro de cada módulo por su correspondiente equipo, pero muy poca integración entre todos los módulos, que se han visto obligados a unirse al final, lo cual ha generado diversos conflictos que podrían haber sido resueltos de haber seguido los consejos de buenas prácticas. 
+Finalmente, nos gustaría cerrar esta breve conclusión exponiendo mejoras que nos gustaría haber implementado como módulo de visualización, pero que por problemas de tiempo y recursos finalmente no se han podido llevar a cabo y se esperan implementar en un futuro por otros alumnos:
+
+* Implementación de resultados de las votaciones en tiempo real
+* Perfeccionar el CSS de la aplicación para que sea completamente responsive.
+* Compartir los resultados a través de LinkedIn
+* Compartir los resultados a través de Telegram
+* Tener disponible la página en más idiomas
+
+
 
 
