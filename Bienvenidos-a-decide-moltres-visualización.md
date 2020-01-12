@@ -1,7 +1,7 @@
 # Decide-Moltres-Visualización
 
 * Grupo 1
-* ID de opera: 160
+* ID de opera: 152
 * Curso escolar: 2019/2020
 * Asignatura: Evolución y gestión de la configuración
 * Milestone en el que se entrega la documentación: M3
