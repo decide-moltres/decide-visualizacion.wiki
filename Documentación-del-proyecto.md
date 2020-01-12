@@ -442,11 +442,17 @@ Con todo esto ya tenemos nuestra incidencia subida a Github. A continuación, la
 Antes de nada, para que no haya conflictos en el repositorio nos vamos a la rama Master y continuación desde master creamos una nueva rama en donde iremos subiendo nuestra implementación. Escribimos los siguientes comandos en la terminal de comandos de Ubuntu:
 
 `git status (comprobamos donde estamos)`
+
 `git checkout master (nos cambiamos a la rama master)`
+
 `git status (confirmamos el cambio de rama)`
+
 `git pull (actualizamos la rama master a su ultima versión para no tener conflictos)`
+
 `git branch -b nombreNuevaRama (creamos la rama nombreNuevaRama)`
+
 `git checkout nombreNuevaRama (nos movemos a la nueva rama creada)`
+
 `git status (confirmamos el cambio de rama)`
 
 Con estos comandos ya tenemos nuestra rama en local para realizar cambios.
@@ -454,9 +460,12 @@ Vamos a dirigirnos al repositorio de github y en nuestro proyecto podemos poner 
 Cuando tengamos una parte del código escrito y funcional y vemos que tiene sentido subirlo a GitHub debemos usar los siguientes comandos:
 
 `git status `(además de decirnos en que rama estamos también podemos ver con este comando que archivos hemos modificado)
+
 `git add .` (añadimos todos los cambios realizados al commit que vamos a subir a github, en su defecto si no queremos subir todo podemos hacer git add urlArchivoQueQueramos y así subir solo algunos archivos en concreto)
+
 `git commit -m “Titulo del commit” -m “cuerpo del commit”`
 **(**)** es importante recalcar que el titulo del commit debe de cumplir la plantilla para commits que el grupo haya acordado
+
 `git push origin nombredeLaRama `(así subimos a la rama que queramos los cambios implementados)
 
 Esta lista de comandos la repetimos tantas veces como queramos subir una actualización al repositorio de GitHub.
