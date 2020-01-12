@@ -367,6 +367,42 @@ Una vez solucionados los conflictos y terminado el proceso de Travis, se sube to
 
 ## Gestión de liberaciones, despliegues y entrega
 
+A continuación vamos a proceder a explicar la gestión de liberaciones, despliegue y entregas, teniendo en cuenta las herramientas y soluciones técnicas que hemos utilizado para nuestro proyecto según las necesidades de cada uno de los miembros. 
+Partimos de que los miembros de nuestro equipo de desarrollo disponen de sistemas operativos distintos: Mac y Windows. Para poder trabajar todos con un entorno común, que en este caso sería una máquina virtual de Ubuntu hemos encontrado dos posibles soluciones técnicas: 
+
+* Virtual Box para los usuarios de windows
+* Parrallels para los usuarios de Mac
+
+Pese a que Virtual Box es compatible con Mac la virtualización resultó problemática debido a problemas de lentitud con la máquina virtual, problema solucionado con Parallels, que está especializada en virtualización con macOs
+Para liberar nuestro código fuera de nuestro entorno local, es decir, nuestra máquina virtual este debe de estar sin errores funcionales. Para esto solo hay permiso de desplegar la aplicación cuando esté en master, es decir cuando la funcionalidad de cada rama de integración está terminada.
+Todo esto está configurado a través de Travis que se encarga de comprobar ciertas cosas como, por ejemplo, los test, para verificar en un alto porcentaje que nuestro software desarrollado no tiene problemas. Si Travis detecta algún tipo de problema en la producción del código o en los Test, mostrará un error que no permitirá lanzar el aviso a Codacy y a Heroku para que la aplicación pueda proceder al despliegue. Es decir, esto nos dará un garantía de seguridad de que nuestra aplicación no se desplegará en la web y no será mostrada al público sin estar completamente funcional. De esta forma también sabemos que si algo está desplegado quiere decir que está funcional y por tanto siempre hay una última versión funcional pese a que haya habido cambios, que sería la que está desplegada.
+
+Tras analizar la situación de nuestro proyecto y hacer un breve estudio sobre cómo utilizar Travis para sacar la mayor rentabilidad posible, concluimos que lo que mejor funcionaría con nuestro estilo de trabajo sería que Travis solo subiera cada vez que se actualizaba un cambio en la rama master. Esto es debido a que al trabajar en las ramas hacemos constantemente diferentes  subidas de código con actualizaciones de pequeñas versiones, y por motivos de tiempo y comodidad no considerábamos necesario que se comprobase el funcionamiento o la  calidad de un código que no estaría subido a la rama principal. 
+Con esta decisión también hacíamos cumplir la idea de realizar la integración continua del grupo. Finalmente, nuestra decisión fue poner que Travis desplegara una vez a la semana con lo último que tuviera en master. También es verdad que los últimos días antes de la entrega eso se cambió a una subida diaria para ir comprobando más diariamente la subida final. En casos que quisiéramos comprobar algún error en heroku o Travis sí que cambiábamos la configuración para que con cada nuevo merge se hiciera la subida.
+Con todo esto nos hemos asegurado de tener una versión de nuestro proyecto final en heroku.
+Tras tener toda la aplicación desplegada con la última versión del repositorio GitHub procedemos a la entrega del proyecto. Podemos diferenciar dos partes de la entrega: Código y documentación.
+
+Por una parte, el código estará subido en su última versión completa al repositorio del equipo de desarrollo: https://github.com/decide-moltres/decide-visualizacion
+A la vez que estará en funcionamiento desplegado en Heroku a través del siguiente enlace: http://decide-moltres-visualizacion.herokuapp.com/
+Se tendrá que rellenar el siguiente formulario completo con la información corespondiente del grupo https://forms.office.com/Pages/ResponsePage.aspx?id=TmhK77WBHEmpjsezG-bEaQKkCykoczJPnsNJZMMkCNlUMVJIOVMwSE9EOUgxNjVBTUJaOVY0MkNDRy4u
+El código será revisado por todos los componentes del grupo, así como probando la aplicación tanto en local como desplegada para asegurar que todo funcione correctamente antes de la entrega. Es importante que todo esté entregado correctamente antes del 12 de enero a las 23:59, ya que una vez que pase esta fecha no se podrán realizar modificaciones de la entrega, y en caso de hacerlo supondrá el suspenso inmediato o el rechazo del proyecto.
+
+La otra parte que jugará un gran papel en la gestión de entregas será la entrega de documentación. La documentación requerida para este proyecto es la siguiente:
+
+* Portada
+* Documentación del proyecto
+* Diario del equipo
+
+Todos estos documentos deben de ser rellenados con formalidad, cumpliendo la normativa que se puede ver en el siguiente enlace: https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto además de cumplir los criterios de evaluación que exije le proyecto, los cuales se pueden ver también en el siguiente enlace: https://1984.lsi.us.es/wiki-egc/images/egc/5/56/TrabajoEGC_1920.pdf
+
+La documentación será subida a la wiki del repositorio del equipo  de desarrollo, y podrá acceder a  ella a través del siguiente enlace: https://github.com/decide-moltres/decide-visualizacion/wiki
+
+La documentación también pasará un control para ser entregada, dónde menos 3 miembros del equipo comprobarán cada parte de la documentación que no hayan hecho ellos, es decir, no se podrá entregar nada de la documentación sin que esta haya sido revisada por alguien más a parte del propio autor. 
+
+Una vez la documentación sea completada por los miembros del grupo y sea unificada, deberá pasarse a lenguaje markdown, ya que será alojada como hemos mencionado anteriormente en la wiki del repositorio de GitHub. 
+
+Una vez que todo esto esté  completo, la entrega habrá sido realizada con éxito.
+
 ## Ejercicio de propuesta de cambio
 
 Para realizar un cambio de funcionalidad en nuestro proyecto lo primero que se debe de hacer, antes de nada, es buscar una funcionalidad que mejore nuestra aplicación y que con las herramientas de las que disponemos sea factible su realización. 
