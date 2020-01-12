@@ -25,12 +25,36 @@
 
 **contraseña admin:** visualizacion
 
-## Resumen ejecutivo
+## Índice   
+1. [Resumen ejecutivo](#id1)
+
+1.1 [Indicadores del proyecto](#id2)
+
+1.2 [Integración con otros equipos](#id3)
+
+2. [Descripción del proyecto](#id4)
+
+3. [Visión global del proceso de desarrollo](#id5)
+
+4. [Gestión de incidencias](#id6)
+
+5. [Entorno de desarrollo](#id7)
+
+6. [Gestión del código fuente](#id8)
+
+7. [Gestión de la construcción e integración continua](#id9)
+
+8. [Gestión de liberaciones, despliegues y entrega](#id10)
+
+9. [Ejercicio de propuesta de cambio](#id11)
+
+10. [Conclusión y trabajo futuro](#id12)
+
+## Resumen ejecutivo<a name="id1"></a>
 
 Nuestro aporte dentro del proyecto Decide como módulo de visualización nace de la necesidad de tomar los datos obtenidos de módulos anteriores y mostrarlos de forma gráfica y agradable para que el usuario pueda disfrutar de una grata experiencia a la hora de utilizar la página web. Partiendo de esta premisa, nuestro objetivo ha sido en todo momento anteponer la simplicidad y la estética y así ofrecer una interfaz amigable. Los principales cambios que se podrán observar están relacionados con la creación de gráficas, la implementación de descarga de los datos de las votaciones, un css amigable, diferentes páginas informativas y de contacto para los usuarios, así como diferentes modos de visualización que permitirán al usuario mejorar su experiencia dependiendo de las necesidades. La página web estará disponible tanto en inglés como en español y será accesible desde diferentes dispositivos. 
 
-### Indicadores del proyecto
-
+### Indicadores del proyecto<a name="id2"></a>
 
 ![](https://fotos.subefotos.com/215a7788f03cd43ebe9b9ecb6f0c16bao.png)
 
@@ -52,7 +76,7 @@ En la tabla puede verse la siguiente información sobre la contribución de cada
 * Issues: Issues internas gestionadas por cada miembro del equipo.
 * Incremento: Principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
-### Integración con otros equipos
+### Integración con otros equipos<a name="id3"></a>
 
 A continuación se puede ver los equipos con los que hemos decidido integrarnos. Uno de los mayores problemas a los que nos hemos enfrentado es que al ser el módulo de visualización, dependíamos directamente de los datos que nos llegasen desde el módulo de postprocesado, por lo que el hecho de que en nuestro equipo no tuviésemos módulo de postprocesado nos restringía las posibilidades a la hora de trabajar, pues no obtenemos los datos de las votaciones. Aun así, decidimos integrarnos con todos los módulos posibles dentro del equipo de desarrollo Moltres, que son los siguientes:
 
@@ -60,12 +84,11 @@ A continuación se puede ver los equipos con los que hemos decidido integrarnos.
 
 La integración se realizará mediante Pull-Requests al [repositorio general](https://github.com/decide-moltres/decide), dónde los diferentes módulos revisarán los cambios para asegurar el correcto funcionamiento. Como módulo de visualización les ofreceremos una forma de visualizar los datos de las votaciones de forma gráfica, sencilla y amigable, a la vez que obtener todos los datos de las votaciones mediante diferentes exportaciones.
 
-## Descripción del proyecto
+## Descripción del proyecto<a name="id4"></a>
 
 Decide es una plataforma de voto electrónica educativa que permite un voto seguro que cumpla garantías básicas como la anonimicidad y el secreto de voto. Al tratarse de un sistema educativo, el sistema intentará ser lo más sencillo posible, aunque ello implique que pueda llegar a ser menos eficiente. 
 
 Para entender el proyecto primero hay que entender los subsistemas que lo componen. Decide está compuesto por diferentes subsistemas que son más o menos independientes entre sí y que se interconectan implementando una API concreta. A continuación definiremos brevemente los subsistemas de los que se compone: 
-
 
 **Autenticación:** Subsistema que se encarga de la autenticación de los votantes. Este subsistema deberá asegurar que los votantes puedan votar correctamente o que no puedan votar más de una vez en la misma votación para asegurar la veracidad de la misma.
 
@@ -122,7 +145,7 @@ Cómo bien hemos mencionado anteriormente, el módulo de visualización se encar
 
 **14. Traducción de la aplicación Español-Inglés:** Traducción de toda la página al inglés para así facilitar a los usuarios un idioma internacional además del español.
 
-## Visión global del proceso de desarrollo
+## Visión global del proceso de desarrollo<a name="id5"></a>
 
 A la hora de abordar el desarrollo del proyecto debemos diferenciar las diferentes fases que hemos seguido según el acuerdo de planificación que se elaboró de primera instancia. Para definir este proceso vamos a dividirlo en las diferentes etapas de las que se compone, explicando cada una de ellas y a su vez enlazándolas con la solución tecnológica utilizada para las mismas. 
 
@@ -159,7 +182,7 @@ Haremos especial hincapié en la versión, ya que se decidió organizar los comm
 
 8. **Heroku:** Heroku es una plataforma como servicio de computación en la nube que soporta distintos lenguajes de programación. Ésta nos ofrece servicios de servidores y redes administrados por Heroku en donde se pueden alojar aplicaciones de diferentes lenguajes de programación como Python, Java, PHP y más. Tras el análisis de Travis, si todo ha funcionado correctamente, la aplicación será desplegada a través de Heroku y podremos acceder a ella para completar así el proceso de desarrollo. 
 
-## Gestión de incidencias
+## Gestión de incidencias <a name="id6"></a>
 
 En este apartado veremos en profundidad cómo se han trabajado las incidencias en este proyecto, desde la creación de éstas hasta la finalización de las mismas. 
 En primer lugar, una incidencia o tarea es un trabajo que debe de realizarse en un tiempo determinado. Llamaremos incidencias a la división de trabajo de los diferentes incrementos que debemos realizar durante el desarrollo de nuestro proyecto. Estas incidencias se crean a partir de varias reuniones de planificación, donde se definen y se asignan entre los diferentes miembros del equipo de desarrollo. 
@@ -236,7 +259,7 @@ En el siguiente enlace se puede ver un ejemplo de una incidencia de error que ha
 
 ![](https://subefotos.com/ver/?75689236611dde9b4c1cd1ceaee130c8o.png)
 
-## Entorno de desarrollo 
+## Entorno de desarrollo <a name="id7"></a>
 
 A la hora de crear arte hecho código fuente, muchas veces necesitamos un buen editor para escribir nuestro código, un compilador a mano o interprete según corresponda a nuestro lenguaje de programación, una conexión a su base de datos fácil y rápida si es que utilizamos. 
 
@@ -270,7 +293,7 @@ No obstante, debido a problemas con las máquinas virtuales, un miembro de nuest
 Para trabajar en Decide, hemos utilizado los lenguajes de programación acordes a la visualización del proyecto, tales como HTML5, JavaScript, jQuery y Python.
 Para la exportación del pdf, hemos utilizado la librería de jsPDF. Luego, para la exportación de Excel, hemos utilizado un par de métodos hechos con Python. Para la creación de las gráficas de barras y de “queso”, hemos utilizado la librería de morris.js.
 
-## Gestión del código fuente
+## Gestión del código fuente <a name="id8"></a>
 
 Para la gestión del código fuente se tomó la decisión en común con el resto de módulos de utilizar GitHub. Como el proyecto de subdivide en diferentes módulos cada uno formado por un equipo diferente, cada equipo dispone de su propio repositorio de GitHub en el que trabajar en el desarrollo de su módulo, a la vez que se dispone de un repositorio común dónde se realiza la integración de todos los módulos. 
 A continuación explicaremos los procesos que hemos seguido de trabajo gracias a las herramientas que nos facilita GitHub para trabajar como equipo: 
@@ -303,7 +326,7 @@ Otra parte importante referente a la gestión del código serían las Pull-Reque
 Revertir cambios en local es mucho más sencillo con diferentes comandos como git reset, pero una vez que están subidos al repositorio puede ser algo más tedioso. Mediante el comando git log —oneline podemos ver fácilmente los commits que han sido realizados en una rama junto con la id del commit, lo cual es realmente útil en caso de necesitar revertirlo o modificarlo, es por ello la importancia de seguir la plantilla estipulada a la hora de realizar los commits, para que todos los miembros del equipo puedan reconocer con facilidad cual es el commit que buscan. 
 Para finalizar con esta explicación sobre gestión del código fuente, menciona que el proceso de subida de código hacia el repositorio general del proyecto dónde se unen todos los módulos será el mismo, mediante una Pull-Request que nos informará si se deben realizar cambios frente a los posibles conflictos que aparezcan. Al ser un proyecto grande con diferentes equipos trabajando será importante llevar una buena gestión de la integración continua que asegure que la unión del código será segura y práctica, y no supondrá una carga de esfuerzo manual muy grande por tener que resolver demasiados conflictos. 
 
-## Gestión de la construcción e integración continua
+## Gestión de la construcción e integración continua <a name="id9"></a>
 
 Desde el principio de la asignatura, todos los miembros del equipo de Decide-moltres-visualización estuvimos de acuerdo en integrarnos con los demás equipos de decide-moltres. Otra cosa que teníamos clara todos los equipos es que para que esta integración pudiese realizarse con éxito, tendríamos que utilizar la herramienta de GitHub.
 GitHub es una forja para alojar proyectos utilizando el sistema de control de versiones Git. Se utiliza principalmente para la creación de código fuente de programas de ordenador. El software que opera GitHub fue escrito en Ruby on Rails.
@@ -382,7 +405,7 @@ Esto es así puesto que el comando $ git merge, nunca nos funcionó como deberí
 Travis-CI es un sistema de Integración Continua, gratuita para proyectos Open Source y de pago para proyectos privados. Se integra sin problemas con GitHub y automáticamente ejecuta el pipeline definido en cada push o pull requests. Testea y buildea aplicaciones escritas en Ruby, Node, Objective-C, Go, Java, C# y F#, entre otras (que corran en Linux).
 Una vez solucionados los conflictos y terminado el proceso de Travis, se sube todo a la rama principal.
 
-## Gestión de liberaciones, despliegues y entrega
+## Gestión de liberaciones, despliegues y entrega <a name="id10"></a>
 
 A continuación vamos a proceder a explicar la gestión de liberaciones, despliegue y entregas, teniendo en cuenta las herramientas y soluciones técnicas que hemos utilizado para nuestro proyecto según las necesidades de cada uno de los miembros. 
 Partimos de que los miembros de nuestro equipo de desarrollo disponen de sistemas operativos distintos: Mac y Windows. Para poder trabajar todos con un entorno común, que en este caso sería una máquina virtual de Ubuntu hemos encontrado dos posibles soluciones técnicas: 
@@ -420,7 +443,7 @@ Una vez la documentación sea completada por los miembros del grupo y sea unific
 
 Una vez que todo esto esté  completo, la entrega habrá sido realizada con éxito.
 
-## Ejercicio de propuesta de cambio
+## Ejercicio de propuesta de cambio <a name="id11"></a>
 
 Para realizar un cambio de funcionalidad en nuestro proyecto lo primero que se debe de hacer, antes de nada, es buscar una funcionalidad que mejore nuestra aplicación y que con las herramientas de las que disponemos sea factible su realización. 
 A continuación, debemos resumir toda la información que conocemos de esa nueva funcionalidad en una incidencia con una plantilla de la cual disponemos en nuestro repositorio de código en Github.
@@ -472,7 +495,7 @@ Esta lista de comandos la repetimos tantas veces como queramos subir una actuali
 Finalmente, cuando toda la implementación esté realizada y todo el código este subido a la rama correspondiente debemos de unir nuestra rama con la de master. Ya se con el git merge o con un pull request hacia master. De las dos formas (si se diera el caso) podemos encontrar conflictos los cuales tenemos que solucionar con la ayuda de GitHub. Cuando los conflictos estén resueltos las dos ramas se fusionarán y quedara la unión de estas en la rama master. 
 Nos dirigimos a la rama master y nos traemos los cambios para comprobar que no ha surgido ningún problema, si esto es así podemos ir a nuestra incidencia asignada, poner su estado en “Terminada” y cerrarla para que los demás integrantes del grupo sepan que has terminado tu tarea.
 
-## Conclusión y trabajo futuro
+## Conclusión y trabajo futuro <a name="id12"></a>
 
 Tras haber finalizado con el desarrollo del proyecto, todos los miembros del equipo en conjunto hemos elaborado las siguientes conclusiones: 
 
